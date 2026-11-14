@@ -8,8 +8,6 @@
 
 Adotaria o versionamento semântico, **SemVer**, no formato `MAJOR.MINOR.PATCH`, definindo a API pública e registrando os lançamentos com tags no Git. O número maior aumenta quando há mudanças incompatíveis; o menor, quando são acrescentadas funcionalidades compatíveis; e o último, quando há correções compatíveis. Essa estratégia ajuda a identificar o impacto de uma atualização e a relacionar cada versão ao código correspondente. Ao aumentar MAJOR, MINOR e PATCH voltam a zero; ao aumentar MINOR, PATCH volta a zero. Uma versão já publicada não deve ser alterada: uma correção recebe outro número.
 
-Fonte: [especificação SemVer 2.0.0](https://semver.org/lang/pt-BR/).
-
 #### 2. Como nomearia a primeira versão para o público?
 
 Considerando que seja o primeiro lançamento estável, com API pública definida, usaria **`1.0.0`**. Se fosse uma prévia para testes, poderia usar `1.0.0-beta.1`; a resposta adota o lançamento estável como premissa.
